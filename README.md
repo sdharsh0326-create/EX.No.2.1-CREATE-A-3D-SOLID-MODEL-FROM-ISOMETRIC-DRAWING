@@ -12,65 +12,27 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+1.Select a new line and create sketch.At first draw a rectangle of 100 mm length and 50
+mm height . click finish and extrude it for 30mm.
+<img width="388" height="631" alt="Screenshot 2026-12-05 180114" src="https://github.com/user-attachments/assets/0b74294b-0612-4fd0-9620-fabf9c3d94a8" />
 
-   Select Sketch > Create Sketch.
-
- ### STEP-2:  Select the Sketch Plane
-
-   Select the Front (XZ) Plane
-
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
    
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+2.  Now again click create sketch and then add a circle of 50 diameter . Again click finish
+sketch and extrude it for 20 mm. 
+  <img width="492" height="632" alt="Screenshot 2026-12-05 180617" src="https://github.com/user-attachments/assets/bab74795-c474-4ca8-9fa8-fbdf19ade529" />
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+3.  Now select the top view . Make a circle and a square there and make sure the dimensions
+of both is 15 mm and then extrude it .
+4.  Finally make a square of 30mm in the centre of the top view . Then extrude it to 10mm .
+And then click the chamber and then change the type from equal distance to distance
+and angle.
+<img width="490" height="823" alt="Screenshot 2026-12-05 180756" src="https://github.com/user-attachments/assets/6214fe0f-f59e-4e11-980f-c9e26682b885" />
 
+5.  Then chooose the distance as 30 mm and the angle as 45 deg.Then save the cahnges taht
+are made by us. Then export it.
+    
 ## OUTPUT
+<img width="975" height="842" alt="Screenshot 2026-12-05 183631" src="https://github.com/user-attachments/assets/64b89c35-d537-4b44-86fb-200e10f9f75b" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
